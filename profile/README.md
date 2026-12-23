@@ -19,6 +19,10 @@ Unity 入门教程、多技术综合示例与课程项目。
 
 [AboutUnityPhysics/UnityTutorials-PhysicalProjectiles](https://github.com/AboutUnityPhysics/UnityTutorials-PhysicalProjectiles) · [AboutUnity/UnityWiki](https://github.com/AboutUnity/UnityWiki)
 
+## 插件示例
+
+- [Unity3D](https://github.com/AboutUnitySamples/Unity3D) · Unity 插件示例
+
 ## 相关专题
 
 [Unity 总目录与通用组件](https://github.com/AboutUnity)
