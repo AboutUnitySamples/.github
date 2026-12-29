@@ -4,6 +4,7 @@ Unity 入门教程、多技术综合示例与课程项目。
 
 ## 项目入口
 
+- [Megacity-Sample](https://github.com/AboutUnitySamples/Megacity-Sample)　Unity 2022.2.0f1 的 ECS 城市场景样例。完整资源需 Git LFS。
 - [2d-techdemos](https://github.com/AboutUnitySamples/2d-techdemos)
 - [50-unity-tips](https://github.com/AboutUnitySamples/50-unity-tips)
 - [Blog-Samples](https://github.com/AboutUnitySamples/Blog-Samples)
